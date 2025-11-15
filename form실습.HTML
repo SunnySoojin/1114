@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko-KO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form 실습 </title>
+    <style>
+      body {
+        font-family: 'Arial', sans-serif;
+        background-color: #f8f9fa;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .modal {
+        width: 400px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        padding: 24px;
+        position: relative;
+      }
+
+      .modal .close-btn {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        width: 20px;
+        cursor: pointer;
+      }
+
+      .modal h2 {
+        font-size: 18px;
+        margin-bottom: 16px;
+        text-align: center;
+      }
+
+      .modal p {
+        font-size: 14px;
+        margin-bottom: 24px;
+        text-align: center;
+      }
+
+      .modal input {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      .checkbox-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+        color: #555;
+        margin-bottom: 16px;
+      }
+
+      .modal button.login-btn {
+        width: 100%;
+        padding: 12px;
+        background-color: #1877f2;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      .extra-links {
+        text-align: center;
+        font-size: 12px;
+        margin-top: 12px;
+        color: #888;
+      }
+
+      .extra-links span {
+        margin: 0 8px;
+      }
+
+      .divider {
+        text-align: center;
+        margin: 16px 0;
+        color: #bbb;
+        font-size: 12px;
+      }
+
+      .social-login {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .social-btn {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        border-radius: 6px;
+        font-size: 14px;
+        border: 1px solid #ddd;
+        cursor: pointer;
+        background: #fff;
+      }
+
+      .social-btn img {
+        width: 20px;
+        margin-right: 10px;
+      }
+
+      .google { border: 1px solid #ddd; }
+      .facebook { border: 1px solid #1877f2; color: #1877f2; }
+      .naver { border: 1px solid #2db400; color: #2db400; }
+      .kakao { border: 1px solid #f7e600; color: #3c1e1e; }
+    </style>
+  </head>
+  <body>
+    <div class="modal">
+      <img src="close.png" alt="닫기 버튼" class="close-btn" />
+      <h2>로그인 또는 회원가입</h2>
+      <p>위니브에서 여러분의 궁금증을 해결하세요! :)</p>
+
+      <input type="text" placeholder="아이디" />
+      <input type="password" placeholder="비밀번호" />
+
+      <div class="checkbox-wrapper">
+        <img src="check-box.png" alt="체크박스" width="16" />
+        <label>로그인 상태 유지</label>
+      </div>
+
+      <button class="login-btn">로그인</button>
+
+      <div class="extra-links">
+        <a href="#">회원가입</a> <span>|</span> <a href="#">아이디/비밀번호 찾기</a>
+      </div>
+
+      <div class="divider">또는</div>
+
+      <div class="social-login">
+        <div class="social-btn google">
+          <img src="Google__G__Logo 1.png" alt="구글 로고" />
+          구글 계정으로 로그인
+        </div>
+        <div class="social-btn facebook">
+          <img src="facebook.png" alt="페이스북 로고" />
+          페이스북 계정으로 로그인
+        </div>
+        <div class="social-btn naver">
+          <img src="naver-logo.png" alt="네이버 로고" />
+          네이버 계정으로 로그인
+        </div>
+        <div class="social-btn kakao">
+          <img src="message-circle.png" alt="카카오 로고" />
+          카카오톡 계정으로 로그인
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
